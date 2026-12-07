@@ -35,7 +35,7 @@ The folder is empty, so there is no existing code or tour to consult. Before ask
 
 **User:** “It's for me. I want to open it, see what I planned for today, and check things off. Start with the first option.”
 
-Claude records personal daily use and moves streaks and history out of scope before asking about today's list.
+Claude writes personal daily use into the spec and moves streaks and history to its non-goals before asking about today's list.
 
 **Screen 2 — Today's list**
 
@@ -72,7 +72,6 @@ Claude updates the spec with the day boundary, recurrence, empty state and add-o
 > **Q9. If a change can't be saved on this device, what should you see?**
 > - Keep the last saved list and show a message with a retry button (Recommended). You can see which changes stuck.
 > - Keep the change visible with an “Unsaved” label and a retry button. The label stays until the change saves.
-
 >
 > **Q10. How should today's checklist be ordered?**
 > - Keep the order you added habits (Recommended). A habit stays in the same spot as you check it off.
@@ -80,7 +79,7 @@ Claude updates the spec with the day boundary, recurrence, empty state and add-o
 
 **User:** “Tap again, and treat those names as the same even if the capitals differ. If saving fails, keep the saved list and let me retry. Keep the order I added habits.”
 
-Claude records the answers and the extra detail about capitalization. The ledger now covers what appears, what is stored, the day boundary, ordering, duplicate and blank names, undo, and failed saves. For this local flow there is no network loading state. Every requirement for this sub-room has a done check.
+Claude writes the answers and the extra detail about capitalization into the spec. The ledger now covers what appears, what is stored, the day boundary, ordering, duplicate and blank names, undo, and failed saves. For this local flow there is no network loading state. Every requirement for this sub-room has a done check.
 
 ## 4. Ask for approval
 
